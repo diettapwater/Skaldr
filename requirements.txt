@@ -1,0 +1,20 @@
+# LLM backends (choose one, install its SDK)
+openai>=1.0.0
+# anthropic>=0.25.0   # only if using LOREMASTER_BACKEND=anthropic
+
+# RAG / lore indexing
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+
+# Character watcher
+watchdog>=3.0.0
+
+# Legacy Edge TTS pipeline (video_assembler.py)
+edge-tts>=6.1.0
+
+# Audio IO for VoxCPM2 assembler (youtube_assembler.py)
+soundfile>=0.12.0
+
+# NOTE: VoxCPM2 itself is installed separately — see
+# https://github.com/modelscope/voxcpm
+# Pin safetensors==0.4.3 (0.7.0 segfaults on Windows CUDA).

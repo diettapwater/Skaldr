@@ -1,0 +1,40 @@
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Secrets
+.env
+*.key
+
+# Generated content
+episodes/
+*_youtube.mp4
+*_draft.mp4
+
+# Local vector stores
+lore_chroma_db/
+loremaster_db/
+chroma_db/
+
+# Character / lore data (personal)
+loremaster_lore/
+character_appearances.json
+
+# Reference audio (personal voices)
+voice_ref.wav
+voice_refs/
+
+# Venv / build
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
